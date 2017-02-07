@@ -1,5 +1,3 @@
-# Changelog
-
 ## v0.0.2
 
 *Updated February 6, 2017*
